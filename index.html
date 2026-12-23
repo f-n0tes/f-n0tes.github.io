@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr"><head><title>F_NOTES: Kulturindustrie, Pädagogik, Graffiti📝</title><meta charset="utf-8"/><link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" href="./static/fonts/literata-latin-wght-normal.woff2"/><link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" href="./static/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="f_notes"/><meta property="og:title" content="F_NOTES: Kulturindustrie, Pädagogik, Graffiti📝"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="F_NOTES: Kulturindustrie, Pädagogik, Graffiti📝"/><meta name="twitter:description" content="RETROGOTT Sie stehen sich im Weg, um den Willen zu umgehen Viele kommen als Missgebildete aus dem Bildungssystem Das sie selektiert und systematisiert Ihre Beine amputiert und ihnen Krücken anmontiert Diese Revolution frisst nicht die Kinder, die sie hat Sondern verstümmelt sie und gibt dann Behind..."/><meta property="og:description" content="RETROGOTT Sie stehen sich im Weg, um den Willen zu umgehen Viele kommen als Missgebildete aus dem Bildungssystem Das sie selektiert und systematisiert Ihre Beine amputiert und ihnen Krücken anmontiert Diese Revolution frisst nicht die Kinder, die sie hat Sondern verstümmelt sie und gibt dann Behind..."/><meta property="og:image:alt" content="RETROGOTT Sie stehen sich im Weg, um den Willen zu umgehen Viele kommen als Missgebildete aus dem Bildungssystem Das sie selektiert und systematisiert Ihre Beine amputiert und ihnen Krücken anmontiert Diese Revolution frisst nicht die Kinder, die sie hat Sondern verstümmelt sie und gibt dann Behind..."/><meta property="twitter:domain" content="f-n0tes.github.io"/><meta property="og:url" content="https://f-n0tes.github.io/index"/><meta property="twitter:url" content="https://f-n0tes.github.io/index"/><link rel="icon" href="./static/icon.png"/><meta name="description" content="RETROGOTT Sie stehen sich im Weg, um den Willen zu umgehen Viele kommen als Missgebildete aus dem Bildungssystem Das sie selektiert und systematisiert Ihre Beine amputiert und ihnen Krücken anmontiert Diese Revolution frisst nicht die Kinder, die sie hat Sondern verstümmelt sie und gibt dann Behind..."/><meta name="generator" content="Quartz"/><meta name="google-site-verification" content="sLQbwrwUJ2DzhY_ffWxexFZBLdaWow9tnX776riYufE"/><link href="./index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvZl9ub3Rlcy9mX25vdGVzL3F1YXJ0ei9jb21wb25lbnRzL3N0eWxlcyIsInNvdXJjZXMiOlsibWVybWFpZC5pbmxpbmUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTs7QUFHRjtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTs7O0FBS0Y7RUFDRTtFQUNBOzs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTs7QUFJRjtFQUNFO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi5leHBhbmQtYnV0dG9uIHtcbiAgcG9zaXRpb246IGFic29sdXRlO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbG9hdDogcmlnaHQ7XG4gIHBhZGRpbmc6IDAuNHJlbTtcbiAgbWFyZ2luOiAwLjNyZW07XG4gIHJpZ2h0OiAwOyAvLyBOT1RFOiByaWdodCB3aWxsIGJlIHNldCBpbiBtZXJtYWlkLmlubGluZS50c1xuICBjb2xvcjogdmFyKC0tZ3JheSk7XG4gIGJvcmRlci1jb2xvcjogdmFyKC0tZGFyayk7XG4gIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgYm9yZGVyOiAxcHggc29saWQ7XG4gIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgb3BhY2l0eTogMDtcbiAgdHJhbnNpdGlvbjogMC4ycztcblxuICAmID4gc3ZnIHtcbiAgICBmaWxsOiB2YXIoLS1saWdodCk7XG4gICAgZmlsdGVyOiBjb250cmFzdCgwLjMpO1xuICB9XG5cbiAgJjpob3ZlciB7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIGJvcmRlci1jb2xvcjogdmFyKC0tc2Vjb25kYXJ5KTtcbiAgfVxuXG4gICY6Zm9jdXMge1xuICAgIG91dGxpbmU6IDA7XG4gIH1cbn1cblxucHJlIHtcbiAgJjpob3ZlciA+IC5leHBhbmQtYnV0dG9uIHtcbiAgICBvcGFjaXR5OiAxO1xuICAgIHRyYW5zaXRpb246IDAuMnM7XG4gIH1cbn1cblxuI21lcm1haWQtY29udGFpbmVyIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICBjb250YWluOiBsYXlvdXQ7XG4gIHotaW5kZXg6IDk5OTtcbiAgbGVmdDogMDtcbiAgdG9wOiAwO1xuICB3aWR0aDogMTAwdnc7XG4gIGhlaWdodDogMTAwdmg7XG4gIG92ZXJmbG93OiBoaWRkZW47XG4gIGRpc3BsYXk6IG5vbmU7XG4gIGJhY2tkcm9wLWZpbHRlcjogYmx1cig0cHgpO1xuICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNSk7XG5cbiAgJi5hY3RpdmUge1xuICAgIGRpc3BsYXk6IGlubGluZS1ibG9jaztcbiAgfVxuXG4gICYgPiAjbWVybWFpZC1zcGFjZSB7XG4gICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gICAgYm9yZGVyLXJhZGl1czogNXB4O1xuICAgIHBvc2l0aW9uOiBmaXhlZDtcbiAgICB0b3A6IDUwJTtcbiAgICBsZWZ0OiA1MCU7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7XG4gICAgaGVpZ2h0OiA4MHZoO1xuICAgIHdpZHRoOiA4MHZ3O1xuICAgIG92ZXJmbG93OiBoaWRkZW47XG5cbiAgICAmID4gLm1lcm1haWQtY29udGVudCB7XG4gICAgICBwYWRkaW5nOiAycmVtO1xuICAgICAgcG9zaXRpb246IHJlbGF0aXZlO1xuICAgICAgdHJhbnNmb3JtLW9yaWdpbjogMCAwO1xuICAgICAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMXMgZWFzZTtcbiAgICAgIG92ZXJmbG93OiB2aXNpYmxlO1xuICAgICAgbWluLWhlaWdodDogMjAwcHg7XG4gICAgICBtaW4td2lkdGg6IDIwMHB4O1xuXG4gICAgICBwcmUge1xuICAgICAgICBtYXJnaW46IDA7XG4gICAgICAgIGJvcmRlcjogbm9uZTtcbiAgICAgIH1cblxuICAgICAgc3ZnIHtcbiAgICAgICAgbWF4LXdpZHRoOiBub25lO1xuICAgICAgICBoZWlnaHQ6IGF1dG87XG4gICAgICB9XG4gICAgfVxuXG4gICAgJiA+IC5tZXJtYWlkLWNvbnRyb2xzIHtcbiAgICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTtcbiAgICAgIGJvdHRvbTogMjBweDtcbiAgICAgIHJpZ2h0OiAyMHB4O1xuICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgIGdhcDogOHB4O1xuICAgICAgcGFkZGluZzogOHB4O1xuICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgIGJvcmRlci1yYWRpdXM6IDZweDtcbiAgICAgIGJveC1zaGFkb3c6IDAgMnB4IDRweCByZ2JhKDAsIDAsIDAsIDAuMSk7XG4gICAgICB6LWluZGV4OiAyO1xuXG4gICAgICAubWVybWFpZC1jb250cm9sLWJ1dHRvbiB7XG4gICAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gICAgICAgIGp1c3RpZnktY29udGVudDogY2VudGVyO1xuICAgICAgICB3aWR0aDogMzJweDtcbiAgICAgICAgaGVpZ2h0OiAzMnB4O1xuICAgICAgICBwYWRkaW5nOiAwO1xuICAgICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICAgIGNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgICAgICAgYm9yZGVyLXJhZGl1czogNHB4O1xuICAgICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgICAgIGZvbnQtc2l6ZTogMTZweDtcbiAgICAgICAgZm9udC1mYW1pbHk6IHZhcigtLWJvZHlGb250KTtcbiAgICAgICAgdHJhbnNpdGlvbjogYWxsIDAuMnMgZWFzZTtcblxuICAgICAgICAmOmhvdmVyIHtcbiAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgICB9XG5cbiAgICAgICAgJjphY3RpdmUge1xuICAgICAgICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpO1xuICAgICAgICB9XG5cbiAgICAgICAgLy8gU3R5bGUgdGhlIHJlc2V0IGJ1dHRvbiBkaWZmZXJlbnRseVxuICAgICAgICAmOm50aC1jaGlsZCgyKSB7XG4gICAgICAgICAgd2lkdGg6IGF1dG87XG4gICAgICAgICAgcGFkZGluZzogMCAxMnB4O1xuICAgICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgfVxuICAgICAgfVxuICAgIH1cbiAgfVxufVxuIl19 */</style><script src="./prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = (() => {
+    const url = new URL("./static/contentIndex.json", location.href)
+    let data
+    const load = () => (data ??= fetch(url).then((res) => res.json()).catch((err) => {
+      data = undefined
+      throw err
+    }))
+    return { then: (resolve, reject) => load().then(resolve, reject) }
+  })()</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://f-n0tes.github.io/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://f-n0tes.github.io/index-og-image.webp"/><meta property="og:image:url" content="https://f-n0tes.github.io/index-og-image.webp"/><meta name="twitter:image" content="https://f-n0tes.github.io/index-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="index"><a class="skip-link" href="#inhalt">Zum Inhalt springen</a><div id="quartz-root" class="page"><header class="site-header"><div class="site-header-inner"><a class="site-title" href="./" aria-label="f_notes, zur Startseite" aria-current="page"><svg class="site-title-mark" aria-hidden="true" focusable="false"><use href="./static/f-marks.svg#v9"></use></svg><span class="site-title-lettering" aria-hidden="true"></span></a><div class="directory needs-js"><button type="button" class="site-header-button directory-open" aria-haspopup="dialog" aria-controls="verzeichnis">Verzeichnis</button><dialog id="verzeichnis" class="directory-dialog" aria-labelledby="verzeichnis-titel"><div class="dialog-head"><h2 id="verzeichnis-titel">Verzeichnis</h2><button type="button" class="dialog-close directory-close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"></path></svg><span>Schließen</span></button></div><nav aria-labelledby="verzeichnis-titel"><ul class="directory-shortcuts"><li><a href="./" aria-current="page">Startseite</a></li><li><a href="./tags/">Schlagworte</a></li></ul><p>Noch keine Notizen veröffentlicht.</p></nav></dialog></div><a class="site-header-button tags-link" href="./tags/">Schlagworte</a><div class="search needs-js"><button type="button" class="site-header-button search-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5.5 5.5"></path></svg><span>Suche</span></button><dialog class="search-dialog" aria-labelledby="suche-titel"><form role="search" class="search-form"><label for="suchfeld" id="suche-titel">Suche</label><button type="button" class="dialog-close search-close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"></path></svg><span>Schließen</span></button><input id="suchfeld" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="suche-hinweis"/><p id="suche-hinweis" class="search-hint">Findet auch Wortteile. Mit # am Anfang nur Schlagworte, zum Beispiel #adorno.</p></form><p role="status" class="search-status"></p><ol class="search-results"></ol><button type="button" class="search-more" hidden>Mehr anzeigen</button></dialog></div><div class="display-settings needs-js"><button type="button" class="site-header-button display-settings-open" aria-expanded="false" aria-controls="ansicht"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M3.5 18.5l4.5-12 4.5 12M5 14.5h6"></path><path d="M14.5 18.5l3-8 3 8M15.5 15.8h4"></path></svg><span>Ansicht</span></button><form id="ansicht" class="display-settings-panel" aria-label="Ansicht" hidden><fieldset><legend>Farben</legend><div class="choice"><label><input type="radio" name="theme" value="auto" checked/><span>Wie das Gerät</span></label><label><input type="radio" name="theme" value="light"/><span>Hell</span></label><label><input type="radio" name="theme" value="dark"/><span>Dunkel</span></label></div></fieldset><fieldset><legend>Textgröße</legend><div class="text-size"><button type="button" data-step="-1" aria-label="A−, Text verkleinern">A−</button><output aria-live="polite">100 %</output><button type="button" data-step="1" aria-label="A+, Text vergrößern">A+</button></div></fieldset><fieldset><legend>Abstände</legend><div class="choice"><label><input type="radio" name="spacing" value="normal" checked/><span>Normal</span></label><label><input type="radio" name="spacing" value="wide"/><span>Weit</span></label></div></fieldset><fieldset><legend>Schrift im Text</legend><div class="choice"><label><input type="radio" name="font" value="serif" checked/><span>Mit Serifen</span></label><label><input type="radio" name="font" value="sans"/><span>Ohne Serifen</span></label></div></fieldset><button type="reset" class="display-settings-reset">Zurücksetzen</button></form></div></div></header><div id="quartz-body"><main id="inhalt" class="center"><div class="page-header popover-hint"><header class="article-header"><h1 class="article-title">F_NOTES: Kulturindustrie, Pädagogik, Graffiti</h1></header></div><article class="popover-hint"><p><img src="./img/f-notes-intro-2.jpg" width="auto" height="auto" alt/></p>
+<blockquote class="callout quote" data-callout="quote">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p><span class="sr-only">Zitat: </span> <a href="https://www.youtube.com/watch?v=VES2pm1JZns" class="external" target="_blank">RETROGOTT<svg class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512" role="img" aria-label="öffnet in neuem Tab"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>Sie stehen sich im Weg, um den Willen zu umgehen<br/>
+Viele kommen als Missgebildete aus dem Bildungssystem<br/>
+Das sie selektiert und systematisiert<br/>
+Ihre Beine amputiert und ihnen Krücken anmontiert<br/>
+Diese Revolution frisst nicht die Kinder, die sie hat<br/>
+Sondern verstümmelt sie und gibt dann Behindertenrabatt<br/>
+Ich ecke an in eingeweihten Zirkeln<br/>
+Gott setzt ’ne weitere Runde aus, ach, würde er doch würfeln<br/>
+Doch weil sein Abbild der schlechteste Verlierer ist<br/>
+Lässt er Regeln ändern, bis der Zufall programmierbar ist<br/>
+Ich drehe euer Einbahnstraßenschild um<br/>
+Und willkommen in der Sackgasse der systematisierten Bildung</p>
+</div>
+</blockquote></article><div class="page-footer"><div class="note-index"><section class="note-index-tags" aria-labelledby="themen"><h2 id="themen">Schlagworte</h2><section class="tag-group"><h3>Autorinnen und Autoren</h3><ul class="tags"><li><a href="./tags/autor/adorno" class="tag-link">Theodor W. Adorno</a></li></ul></section><section class="tag-group"><h3>Themen</h3><ul class="tags"><li><a href="./tags/thema/kritischetheorie" class="tag-link">kritischetheorie<span class="tag-count" aria-hidden="true">1</span><span class="sr-only">, 1 Notiz</span></a></li></ul></section></section></div></div></main><aside class="right sidebar"></aside></div><footer class="site-footer"><div class="site-footer-inner"><ul><li><a href="#inhalt">Nach oben</a></li><li><a href="./">Startseite</a></li><li><a href="./tags/">Schlagworte</a></li><li><a href="./index.xml" data-router-ignore="true">RSS-Feed</a></li></ul><p>© 2026 f_notes. Erstellt mit <a href="https://quartz.jzhao.xyz/">Quartz 4.5.2</a>.</p></div></footer></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;t.classList.contains("is-collapsed")?e.style.height="0":e.style.height=e.scrollHeight+"px"}function o(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n)),e.classList.contains("is-collapsed")?s.style.height="0":s.style.height=s.scrollHeight+"px"}}document.addEventListener("nav",o);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="./postscript.js" type="module"></script></html>
